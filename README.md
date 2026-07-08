@@ -1,29 +1,43 @@
 <h1 align="center">Hi 👋, I'm Isaac</h1>
 
-<h3 align="center">Software Developer • Backend • Frontend • AI Systems</h3>
+<h3 align="center">Software Developer • Systems Builder • AI + Data Interfaces</h3>
 
 <p align="center">
-I build systems that connect databases, AI, and web interfaces.
+I build intelligent systems that connect <b>databases, AI, and dynamic web interfaces</b>.
+<br/>
+Focused on turning complex data into simple, usable tools.
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=isakgu&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=isakgu&show_icons=true&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=isakgu&theme=radical" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=isakgu&theme=radical&hide_border=true" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **AI-powered layout generation systems**
-- 🧠 I design **data-driven UI frameworks**
-- ⚙️ I build backend systems using **Node.js, PHP, and TypeScript**
-- 💡 I enjoy turning complex systems into simple tools
+* 🔭 Building **AI-powered layout generation systems**
+* 🧠 Designing **Canvas-based dynamic UI frameworks**
+* ⚙️ Developing backend systems with **Node.js, PHP, TypeScript**
+* 🧩 Focused on **data-driven architecture and system design**
+* 💡 I simplify complex workflows into scalable tools
+
+---
+
+## 🧠 Current Focus
+
+> Reimagining **Canvas as a dynamic system**, not just a display layer.
+
+* Toggle tables dynamically (on/off)
+* Save and restore **View Presets**
+* Integrate AI for **automatic UI generation**
+* Build reusable **data-to-interface pipelines**
 
 ---
 
@@ -46,17 +60,32 @@ I build systems that connect databases, AI, and web interfaces.
 ## 📦 Featured Projects
 
 ### ⚡ Gemini Layout Generator
-AI system that converts database schemas into structured JSON layouts.
 
-### 🧩 Mutall Studio
-Custom UI + backend system for structured data workflows.
+AI-powered system that transforms **database schemas → structured UI layouts (JSON)**.
+
+* Automates UI generation
+* Integrates with real backend data
+* Reduces manual frontend work
+
+---
+
+### 🧩 Mutall Studio (Canvas System)
+
+Custom-built framework for **data visualization and interaction**.
+
+**Core Features:**
+
+* Dynamic table rendering
+* Toggle-based UI (show/hide data views)
+* View Presets (save & restore layouts)
+* Schema-driven interface generation
 
 ---
 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isakgu&theme=react-dark" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isakgu&theme=react-dark&hide_border=true" />
 </p>
 
 ---
@@ -68,3 +97,15 @@ Custom UI + backend system for structured data workflows.
     <img src="https://img.shields.io/badge/GitHub-isakgu-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
+
+---
+
+## ⚡ Philosophy
+
+> "Good systems are not just built — they are designed to evolve."
+
+I focus on building systems that:
+
+* Scale with data
+* Adapt to user needs
+* Integrate intelligence (AI) naturally
