@@ -3,41 +3,43 @@
 <h3 align="center">Software Developer • Systems Builder • AI + Data Interfaces</h3>
 
 <p align="center">
-I build intelligent systems that connect <b>databases, AI, and dynamic web interfaces</b>.
+I build systems that turn <b>raw data into intelligent, usable interfaces</b>.
 <br/>
-Focused on turning complex data into simple, usable tools.
+Focused on AI-driven workflows, database architecture, and dynamic frontend systems.
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=isakgu&show_icons=true&theme=radical&hide_border=true" />
-</p>
+## 🚀 What I'm Building Right Now
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=isakgu&theme=radical&hide_border=true" />
-</p>
+### 🍽 AI-Powered MPESA Payment Tracking System
 
----
+A real-world system that transforms **MPESA SMS messages into a full payment tracking platform**.
 
-## 🚀 About Me
-
-* 🔭 Building **AI-powered layout generation systems**
-* 🧠 Designing **Canvas-based dynamic UI frameworks**
-* ⚙️ Developing backend systems with **Node.js, PHP, TypeScript**
-* 🧩 Focused on **data-driven architecture and system design**
-* 💡 I simplify complex workflows into scalable tools
+#### 🔄 System Flow
 
 ---
 
-## 🧠 Current Focus
+## ⚡ Core Features
 
-> Reimagining **Canvas as a dynamic system**, not just a display layer.
+- 📥 Extract structured data from raw SMS using AI
+- 🧠 Convert unstructured text → clean JSON
+- 🗄 Store transactions in MySQL
+- 🔍 Search parents by phone or name
+- 📊 View full payment history
+- ✍️ Fill missing student & grade data
+- 💰 Track balances based on grade pricing
 
-* Toggle tables dynamically (on/off)
-* Save and restore **View Presets**
-* Integrate AI for **automatic UI generation**
-* Build reusable **data-to-interface pipelines**
+---
+
+## 🧠 What This Represents
+
+This project shows how I build:
+
+- AI-assisted data pipelines
+- Real-world backend systems
+- Database-driven applications
+- Data → Interface workflows
 
 ---
 
@@ -47,13 +49,35 @@ Focused on turning complex data into simple, usable tools.
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge"/>
 
 </p>
+
+---
+
+## 🧩 System Architecture
+
+### Backend (Node.js)
+
+- Handles AI data ingestion
+- Processes and validates data
+- Stores records in database
+- Provides REST APIs for frontend
+
+### Database (MySQL)
+
+- Payments table with unique MPESA codes
+- Nullable fields for manual completion
+- Structured for search and reporting
+
+### Frontend (React)
+
+- Dashboard for viewing payments
+- Search + filter system
+- Edit interface for missing data
+- Dynamic rendering of database content
 
 ---
 
@@ -61,28 +85,47 @@ Focused on turning complex data into simple, usable tools.
 
 ### ⚡ Gemini Layout Generator
 
-AI-powered system that transforms **database schemas → structured UI layouts (JSON)**.
+AI-powered system that converts:
 
-* Automates UI generation
-* Integrates with real backend data
-* Reduces manual frontend work
+- Automates frontend generation
+- Reduces manual UI coding
+- Bridges backend and interface design
 
 ---
 
 ### 🧩 Mutall Studio (Canvas System)
 
-Custom-built framework for **data visualization and interaction**.
+A custom system for **data visualization and interaction**.
 
 **Core Features:**
 
-* Dynamic table rendering
-* Toggle-based UI (show/hide data views)
-* View Presets (save & restore layouts)
-* Schema-driven interface generation
+- Dynamic table rendering
+- Toggle-based UI systems
+- View Presets (save & restore layouts)
+- Schema-driven interface generation
+
+---
+
+## 🧠 Current Focus
+
+> Building systems where **data directly controls the interface**
+
+- Dynamic UI generation from database schemas
+- AI-assisted layout creation
+- Reusable data → UI pipelines
+- Moving beyond static frontend design
 
 ---
 
 ## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=isakgu&show_icons=true&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=isakgu&theme=radical&hide_border=true" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=isakgu&theme=react-dark&hide_border=true" />
@@ -106,6 +149,7 @@ Custom-built framework for **data visualization and interaction**.
 
 I focus on building systems that:
 
-* Scale with data
-* Adapt to user needs
-* Integrate intelligence (AI) naturally
+- Scale with data
+- Adapt to real-world workflows
+- Turn raw data into meaningful interfaces
+- Integrate AI naturally into applications
