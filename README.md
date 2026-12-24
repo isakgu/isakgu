@@ -13,24 +13,7 @@
 ---
 
 ## Stack
+`Node.js` · `Express` · `TypeScript` · `React` · `MySQL 8.0` · `TiDB Cloud` · `Google Gemini` · `jsPDF` · `Render` · `Vercel`
 
-| Layer | Technologies | Responsibilities |
-| :--- | :--- | :--- |
-| **Backend & API** | `Node.js` · `Express` · `TypeScript` | REST API (`chakul-api`), authentication, validation, and business logic |
-| **Database & Cloud** | `MySQL 8.0` · `TiDB Cloud` | Pooled `mysql2/promise` connections (SSL/TLS), schema parity, and verified migrations |
-| **Frontend** | `React` · `TypeScript` | Responsive operations UI, ledger filtering, and balance views |
-| **Documents & AI** | `jsPDF` · `Google Gemini` | Printable A5 PDF receipt exports and assisted parsing workflows |
-| **Delivery** | `Render` · `Vercel` | Split API and web deployments, environment isolation, and health checks |
-
----
-
-## Featured Project
-
-### [Lishera (Chakul V2)](https://github.com/isakgu)
-
-> School lunch billing and M-Pesa reconciliation platform engineered for auditable termly fee tracking.
-
-- **SMS-to-Ledger Ingestion** — Parses M-Pesa payment SMS messages into structured transactions and matches them to student accounts.
-- **Sibling Splits & Audit Trails** — Allocates multi-child payments cleanly while preserving edit history across invoices, periods, and rates.
-- **A5 PDF Receipts** — Generates client-side `jsPDF` receipts with reference codes, amounts paid, and remaining balances.
-- **Production Operations** — Supports CLI-verified `MySQL 8.0` to `TiDB Cloud` cutovers, health checks, and separate `Render` / `Vercel` hosting.
+## Featured: [Lishera (Chakul V2)](https://github.com/isakgu)
+School lunch billing & M-Pesa reconciliation — SMS-to-ledger matching, sibling splits, audit trails, and instant A5 PDF receipts.ng.
