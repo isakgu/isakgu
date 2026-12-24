@@ -1,3 +1,132 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Isaac Gatonye — Node.js Developer">
-  <!-- paste the SVG from above here -->
+  <defs>
+    <linearGradient id="frameBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b10"/>
+      <stop offset="55%" stop-color="#0b1518"/>
+      <stop offset="100%" stop-color="#070d12"/>
+    </linearGradient>
+
+    <radialGradient id="auroraTeal" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#0f766e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070b10" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auroraCyan" cx="88%" cy="82%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#286b63" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070b10" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <linearGradient id="cardFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111d24" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0a1217" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .eyebrow { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 2.4px; fill: #5eead4; }
+      .title { font: 800 36px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f8fafc; letter-spacing: -0.6px; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #94a3b8; }
+      .pill-text { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #ccfbf1; }
+      .node-title { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f1f5f9; }
+      .node-sub { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #7dd3fc; }
+      .pipe-dash {
+        fill: none;
+        stroke: url(#pipeGrad);
+        stroke-width: 2.5;
+        stroke-dasharray: 7 9;
+        animation: dashFlow 2.2s linear infinite;
+      }
+      .aurora-drift {
+        transform-origin: center;
+        animation: drift 9s ease-in-out infinite alternate;
+      }
+      .fade-up {
+        opacity: 0;
+        animation: rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .d1 { animation-delay: 0.08s; }
+      .d2 { animation-delay: 0.2s; }
+      .d3 { animation-delay: 0.35s; }
+      @keyframes dashFlow { to { stroke-dashoffset: -32; } }
+      @keyframes drift {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(18px, -10px) scale(1.05); }
+      }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pipe-dash, .aurora-drift, .fade-up { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#frameBg)" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="958" height="278" rx="18" fill="url(#grid)"/>
+
+  <g class="aurora-drift">
+    <ellipse cx="190" cy="60" rx="280" ry="130" fill="url(#auroraTeal)"/>
+    <ellipse cx="810" cy="220" rx="260" ry="120" fill="url(#auroraCyan)"/>
+  </g>
+
+  <text x="44" y="50" class="eyebrow fade-up d1">ISAKGU // SYSTEMS &amp; BACKEND</text>
+  <text x="44" y="92" class="title fade-up d2">Isaac Gatonye</text>
+  <text x="44" y="120" class="subtitle fade-up d2">Node.js Developer · turning messy data into fast, auditable web apps.</text>
+
+  <rect x="742" y="34" width="174" height="30" rx="15" fill="#0f2928" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <circle cx="761" cy="49" r="4.5" fill="#2dd4bf" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="774" y="53" class="pill-text">SHIPPING LISHERA V2</text>
+
+  <line x1="80" y1="208" x2="880" y2="208" stroke="#1e293b" stroke-width="3"/>
+  <line x1="80" y1="208" x2="880" y2="208" class="pipe-dash"/>
+
+  <circle cx="80" cy="208" r="5" fill="#5eead4" filter="url(#glow)">
+    <animateMotion path="M 0 0 L 800 0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g class="fade-up d3">
+    <rect x="44" y="164" width="196" height="62" rx="10" fill="url(#cardFill)" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="60" y="189" class="node-title">01 · Ingest</text>
+    <text x="60" y="209" class="node-sub">.xlsx · mpesa.txt</text>
+
+    <rect x="272" y="164" width="196" height="62" rx="10" fill="url(#cardFill)" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="288" y="189" class="node-title">02 · Normalize</text>
+    <text x="288" y="209" class="node-sub">Node.js · ETL</text>
+
+    <rect x="500" y="164" width="196" height="62" rx="10" fill="url(#cardFill)" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="516" y="189" class="node-title">03 · Reconcile</text>
+    <text x="516" y="209" class="node-sub">MySQL 8.0 · TiDB</text>
+
+    <rect x="728" y="164" width="188" height="62" rx="10" fill="url(#cardFill)" stroke="#5eead4" stroke-opacity="0.45"/>
+    <text x="744" y="189" class="node-title">04 · Receipts</text>
+    <text x="744" y="209" class="node-sub">A5 PDF · Audits</text>
+  </g>
 </svg>
