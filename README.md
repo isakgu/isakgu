@@ -1,9 +1,9 @@
 <div align="center">
 
-# Hi 👋, I'm Isaac Gatonye
-**Node.js Developer • Systems & AI Interfaces**
-
-Turning messy data into fast, clean web apps.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg">
+  <img src="./assets/banner.svg" alt="Isaac Gatonye — Node.js Developer" width="100%">
+</picture>
 
 [![GitHub](https://img.shields.io/badge/GitHub-isakgu-286b63?style=flat-square&logo=github&logoColor=white)](https://github.com/isakgu)
 
