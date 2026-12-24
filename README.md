@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=4" alt="Isaac Gatonye — Node.js Developer" width="100%">
+<img src="./assets/banner.gif?v=5" alt="Isaac Gatonye — Node.js Developer" width="100%">
 
 <br>
 
