@@ -13,7 +13,7 @@
 ---
 
 ## Stack
-`Node.js` · `Express` · `TypeScript` · `React` · `MySQL 8.0` · `TiDB Cloud` · `Google Gemini` · `jsPDF` · `Render` · `Vercel`
+`Node.js` · `Express` · `TypeScript` · `React` · `MySQL 8.0` · `TiDB Cloud` · `Google Gemini` · `jsPDF` · `Render` · `Vercel`· `linux`
 
-## Featured: [Lishera (Chakul V2)](https://github.com/isakgu)
-School lunch billing & M-Pesa reconciliation — SMS-to-ledger matching, sibling splits, audit trails, and instant A5 PDF receipts.ng.
+## Featured: [Lishera](https://github.com/isakgu)
+Meal billing and M-Pesa matching — automatic SMS linking, family fee splits, full audit logs, and ready-to-print A5 PDF receipts.
