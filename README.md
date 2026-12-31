@@ -35,24 +35,6 @@
 - 🧾 **Full audit logs** for every balance change
 - 🖨️ **Print-ready A5 PDF receipts**, generated with jsPDF
 
----
-
-## 🛠️ Currently
-
-
-- 🗄️ Writing raw SQL in phpMyAdmin, because sometimes you just need to see the rows
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=isakgu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isakgu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
-
-</div>
-
 
 ## 📫 Let's Connect
 
